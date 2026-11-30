@@ -21528,7 +21528,7 @@
     "variant_ids": [
       45526912794865
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-26T18:00:50+09:00",
     "created_at": "2024-09-18T17:23:52+09:00"
   },
@@ -40066,29 +40066,6 @@
     "created_at": "2026-11-09T15:42:23+09:00"
   },
   {
-    "id": 15300918411505,
-    "title": "ちいかわ ちいかわクリニック ぬいぐるみも入る！ おくすり袋風なポーチ",
-    "price": "1980",
-    "url": "https://chiikawamarket.jp/collections/all/products/4571609415183",
-    "image": {
-      "id": 51474820858097,
-      "created_at": "2026-11-11T11:47:30+09:00",
-      "position": 1,
-      "updated_at": "2026-11-11T11:47:31+09:00",
-      "product_id": 15300918411505,
-      "variant_ids": [],
-      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609415183_1_2c86b885-f892-4b61-9c47-280d65611897.jpg?v=1794365251",
-      "width": 1200,
-      "height": 1200
-    },
-    "variant_ids": [
-      67475489161457
-    ],
-    "available": false,
-    "published_at": "2026-11-27T11:00:53+09:00",
-    "created_at": "2026-11-09T16:38:42+09:00"
-  },
-  {
     "id": 15300918378737,
     "title": "ちいかわ ちいかわクリニック ぬいぐるみも入る！ レントゲンなクリアポーチ",
     "price": "1430",
@@ -45070,7 +45047,7 @@
     "variant_ids": [
       48649715351793
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-19T18:00:09+09:00",
     "created_at": "2026-08-26T15:10:23+09:00"
   },
@@ -57731,7 +57708,7 @@
     "variant_ids": [
       45375825641713
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-10-29T18:00:50+09:00",
     "created_at": "2024-08-26T17:31:43+09:00"
   },
@@ -91106,7 +91083,7 @@
     "variant_ids": [
       67614865654001
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-27T11:00:07+09:00",
     "created_at": "2026-11-24T12:02:55+09:00"
   },
@@ -182971,7 +182948,7 @@
     "variant_ids": [
       43764097286385
     ],
-    "available": true,
+    "available": false,
     "published_at": "2025-06-26T18:00:21+09:00",
     "created_at": "2023-04-19T20:39:15+09:00"
   },
@@ -198915,7 +198892,7 @@
     "variant_ids": [
       67254681665777
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-26T18:00:01+09:00",
     "created_at": "2026-10-19T13:25:40+09:00"
   },

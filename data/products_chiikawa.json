@@ -21459,7 +21459,7 @@
     "variant_ids": [
       45526912991473
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-26T18:00:48+09:00",
     "created_at": "2024-09-18T17:23:55+09:00"
   },
@@ -49172,7 +49172,7 @@
     "variant_ids": [
       48649715974385
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-19T18:00:07+09:00",
     "created_at": "2026-08-26T15:10:40+09:00"
   },
@@ -63224,6 +63224,52 @@
     "created_at": "2026-01-07T17:52:11+09:00"
   },
   {
+    "id": 9821306388721,
+    "title": "ちいかわ ちいプラ ちいかわと自転車【2026年12月18日先行予約・2026年12月25日発売】",
+    "price": "1650",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609412267",
+    "image": {
+      "id": 51774038049009,
+      "created_at": "2026-12-04T16:03:15+09:00",
+      "position": 1,
+      "updated_at": "2026-12-04T16:03:17+09:00",
+      "product_id": 9821306388721,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412267_1_ce91625e-d35a-4ad4-84da-5599c9c97fbe.jpg?v=1796367797",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      48777754673393
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:32:27+09:00",
+    "created_at": "2026-09-18T11:47:41+09:00"
+  },
+  {
+    "id": 9821306519793,
+    "title": "ちいかわ ちいプラ ハチワレと自転車【2026年12月18日先行予約・2026年12月25日発売】",
+    "price": "1980",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609412274",
+    "image": {
+      "id": 51774052106481,
+      "created_at": "2026-12-04T16:04:47+09:00",
+      "position": 1,
+      "updated_at": "2026-12-04T16:04:48+09:00",
+      "product_id": 9821306519793,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609412274_1_31863408-3fce-4e7f-98a4-6f4a2f6047b8.jpg?v=1796367888",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      48777754902769
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:32:43+09:00",
+    "created_at": "2026-09-18T11:48:49+09:00"
+  },
+  {
     "id": 8814269661425,
     "title": "ちいかわ ちょうどいいフラットケース",
     "price": "1628",
@@ -71895,7 +71941,7 @@
     "variant_ids": [
       47133306650865
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-10-29T18:00:15+09:00",
     "created_at": "2025-11-18T14:19:25+09:00"
   },
@@ -71987,7 +72033,7 @@
     "variant_ids": [
       44049958895857
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-10-29T18:00:55+09:00",
     "created_at": "2023-11-08T12:57:39+09:00"
   },
@@ -84496,7 +84542,7 @@
     "variant_ids": [
       47762518180081
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-02-06T11:00:24+09:00",
     "created_at": "2026-02-03T16:01:43+09:00"
   },
@@ -97388,7 +97434,7 @@
     "variant_ids": [
       46083430252785
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-19T18:00:36+09:00",
     "created_at": "2025-04-22T10:19:33+09:00"
   },
@@ -105177,7 +105223,7 @@
     "variant_ids": [
       45950769791217
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-12-03T18:00:35+09:00",
     "created_at": "2025-02-21T21:58:12+09:00"
   },
@@ -106971,7 +107017,7 @@
     "variant_ids": [
       48112955785457
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-26T18:00:29+09:00",
     "created_at": "2026-04-30T10:38:41+09:00"
   },
@@ -164322,7 +164368,7 @@
     "variant_ids": [
       43955028132081
     ],
-    "available": true,
+    "available": false,
     "published_at": "2023-09-29T11:00:14+09:00",
     "created_at": "2023-09-28T11:52:18+09:00"
   },
@@ -176416,7 +176462,7 @@
     "variant_ids": [
       47940171825393
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-07-30T00:00:56+09:00",
     "created_at": "2026-03-19T13:54:28+09:00"
   },
@@ -177891,6 +177937,29 @@
     "available": false,
     "published_at": "2024-09-27T11:00:27+09:00",
     "created_at": "2024-09-24T15:40:02+09:00"
+  },
+  {
+    "id": 15350359884017,
+    "title": "ちいかわ マスコットセット（福の神なくりまんじゅう・おかめ）",
+    "price": "3080",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609413806",
+    "image": {
+      "id": 51720075149553,
+      "created_at": "2026-12-01T10:21:31+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:21:32+09:00",
+      "product_id": 15350359884017,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413806_0.jpg?v=1796088092",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759174680817
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:32:58+09:00",
+    "created_at": "2026-11-30T15:15:41+09:00"
   },
   {
     "id": 8647136149745,
@@ -188793,6 +188862,190 @@
     "created_at": "2022-06-12T20:29:12+09:00"
   },
   {
+    "id": 15350360080625,
+    "title": "ちいかわ ラバーストラップキーホルダー（うさぎ）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419983",
+    "image": {
+      "id": 51720102576369,
+      "created_at": "2026-12-01T10:25:42+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:25:43+09:00",
+      "product_id": 15350360080625,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419983_1.jpg?v=1796088343",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759177236721
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:20+09:00",
+    "created_at": "2026-11-30T15:15:47+09:00"
+  },
+  {
+    "id": 15350360146161,
+    "title": "ちいかわ ラバーストラップキーホルダー（くりまんじゅう）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419938",
+    "image": {
+      "id": 51720166277361,
+      "created_at": "2026-12-01T10:35:19+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:35:20+09:00",
+      "product_id": 15350360146161,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419938_1.jpg?v=1796088920",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759177302257
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:40+09:00",
+    "created_at": "2026-11-30T15:15:51+09:00"
+  },
+  {
+    "id": 15350359916785,
+    "title": "ちいかわ ラバーストラップキーホルダー（ちいかわ）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419914",
+    "image": {
+      "id": 51720101822705,
+      "created_at": "2026-12-01T10:25:12+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:25:13+09:00",
+      "product_id": 15350359916785,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419914_2_34b9c487-3321-4f8d-b943-6f006cf2d82e.jpg?v=1796088313",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759174713585
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:06+09:00",
+    "created_at": "2026-11-30T15:15:43+09:00"
+  },
+  {
+    "id": 15350360277233,
+    "title": "ちいかわ ラバーストラップキーホルダー（シーサー）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419990",
+    "image": {
+      "id": 51720167784689,
+      "created_at": "2026-12-01T10:36:16+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:36:17+09:00",
+      "product_id": 15350360277233,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419990_1.jpg?v=1796088977",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759177957617
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:58+09:00",
+    "created_at": "2026-11-30T15:15:55+09:00"
+  },
+  {
+    "id": 15350360047857,
+    "title": "ちいかわ ラバーストラップキーホルダー（ハチワレ）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419969",
+    "image": {
+      "id": 51720099823857,
+      "created_at": "2026-12-01T10:23:58+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:23:59+09:00",
+      "product_id": 15350360047857,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419969_1.jpg?v=1796088239",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759177203953
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:12+09:00",
+    "created_at": "2026-11-30T15:15:46+09:00"
+  },
+  {
+    "id": 15350360113393,
+    "title": "ちいかわ ラバーストラップキーホルダー（モモンガ）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419945",
+    "image": {
+      "id": 51720165294321,
+      "created_at": "2026-12-01T10:34:46+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:34:47+09:00",
+      "product_id": 15350360113393,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419945_1.jpg?v=1796088887",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759177269489
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:27+09:00",
+    "created_at": "2026-11-30T15:15:49+09:00"
+  },
+  {
+    "id": 15350360211697,
+    "title": "ちいかわ ラバーストラップキーホルダー（ラッコ）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609420019",
+    "image": {
+      "id": 51720166965489,
+      "created_at": "2026-12-01T10:35:50+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:35:51+09:00",
+      "product_id": 15350360211697,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609420019_1.jpg?v=1796088951",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759177924849
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:33:51+09:00",
+    "created_at": "2026-11-30T15:15:53+09:00"
+  },
+  {
+    "id": 15350360342769,
+    "title": "ちいかわ ラバーストラップキーホルダー（古本屋）",
+    "price": "770",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609419976",
+    "image": {
+      "id": 51720169488625,
+      "created_at": "2026-12-01T10:37:13+09:00",
+      "position": 1,
+      "updated_at": "2026-12-01T10:37:14+09:00",
+      "product_id": 15350360342769,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609419976_1.jpg?v=1796089034",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759178121457
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:34:05+09:00",
+    "created_at": "2026-11-30T15:15:56+09:00"
+  },
+  {
     "id": 8814269497585,
     "title": "ちいかわ ラバートレー（スルメ）",
     "price": "1650",
@@ -191503,7 +191756,7 @@
     "variant_ids": [
       48377625575665
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-12-03T18:00:14+09:00",
     "created_at": "2026-07-06T15:00:42+09:00"
   },
@@ -198063,6 +198316,29 @@
     "available": false,
     "published_at": "2026-09-17T18:01:23+09:00",
     "created_at": "2025-03-11T11:47:53+09:00"
+  },
+  {
+    "id": 15350359752945,
+    "title": "ちいかわ 優しくなったうさぎとお守りセット",
+    "price": "2750",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609413790",
+    "image": {
+      "id": 51737056936177,
+      "created_at": "2026-12-02T14:34:07+09:00",
+      "position": 1,
+      "updated_at": "2026-12-02T14:34:08+09:00",
+      "product_id": 15350359752945,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609413790_0.jpg?v=1796189648",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      67759173173489
+    ],
+    "available": false,
+    "published_at": "2026-12-04T19:32:50+09:00",
+    "created_at": "2026-11-30T15:15:37+09:00"
   },
   {
     "id": 15275596644593,

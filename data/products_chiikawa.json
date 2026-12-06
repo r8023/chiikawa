@@ -31592,7 +31592,7 @@
     "variant_ids": [
       48101814763761
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-26T18:00:30+09:00",
     "created_at": "2026-04-28T16:23:26+09:00"
   },
@@ -95518,7 +95518,7 @@
     "variant_ids": [
       67376484385009
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-06T11:00:31+09:00",
     "created_at": "2026-10-30T13:14:23+09:00"
   },
@@ -95541,7 +95541,7 @@
     "variant_ids": [
       67376484647153
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-11-06T11:00:29+09:00",
     "created_at": "2026-10-30T13:14:25+09:00"
   },
@@ -104947,7 +104947,7 @@
     "variant_ids": [
       45950770544881
     ],
-    "available": true,
+    "available": false,
     "published_at": "2025-06-05T18:00:12+09:00",
     "created_at": "2025-02-21T21:58:33+09:00"
   },
@@ -108950,7 +108950,7 @@
     "variant_ids": [
       48377626001649
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-12-03T18:00:10+09:00",
     "created_at": "2026-07-06T15:00:52+09:00"
   },
@@ -200230,7 +200230,7 @@
     "variant_ids": [
       47083495096561
     ],
-    "available": true,
+    "available": false,
     "published_at": "2025-11-07T11:00:21+09:00",
     "created_at": "2025-11-04T15:30:12+09:00"
   },
@@ -234221,7 +234221,7 @@
     "variant_ids": [
       45054181867761
     ],
-    "available": true,
+    "available": false,
     "published_at": "2024-06-14T11:00:06+09:00",
     "created_at": "2024-06-10T16:53:31+09:00"
   },

@@ -2715,7 +2715,7 @@
   },
   {
     "id": 15335518634225,
-    "title": "【予約・数量限定】ちいかわ ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションvol.1（全4種）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
+    "title": "【予約・数量限定】ちいかわ ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションVol.1（全4種）【2027年3月下旬以降、入荷次第の順次発送（発送延期の場合もキャンセル不可）】【通常商品と同時購入・配送希望日指定不可】【キャンペーン対象】",
     "price": "1650",
     "url": "https://chiikawamarket.jp/collections/all/products/4571609412854-01",
     "image": {
@@ -29701,7 +29701,7 @@
     "variant_ids": [
       48449029865713
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-10-29T18:00:02+09:00",
     "created_at": "2026-07-28T12:18:25+09:00"
   },
@@ -39182,7 +39182,7 @@
   },
   {
     "id": 15329249853681,
-    "title": "ちいかわ ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションvol.1（全4種）",
+    "title": "ちいかわ ちいかわクリニック GPSBOX ナースになっちゃった・・・！お助けフィギュアコレクションVol.1（全4種）",
     "price": "1650",
     "url": "https://chiikawamarket.jp/collections/all/products/4571609412854",
     "image": {
@@ -102527,7 +102527,7 @@
     "variant_ids": [
       47882362585329
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-03-13T11:01:25+09:00",
     "created_at": "2026-03-09T17:18:38+09:00"
   },
@@ -102964,7 +102964,7 @@
     "variant_ids": [
       45950770249969
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-12-03T18:00:30+09:00",
     "created_at": "2025-02-21T21:58:24+09:00"
   },
@@ -104577,29 +104577,6 @@
     "available": false,
     "published_at": "2023-11-02T11:00:00+09:00",
     "created_at": "2023-10-31T12:22:07+09:00"
-  },
-  {
-    "id": 9301108261105,
-    "title": "ちいかわ キャラ撮りスティック（ハチワレ：ピース）",
-    "price": "1540",
-    "url": "https://chiikawamarket.jp/collections/all/products/4582751119324",
-    "image": {
-      "id": 46627749855473,
-      "created_at": "2025-09-22T17:54:40+09:00",
-      "position": 1,
-      "updated_at": "2025-09-22T17:54:42+09:00",
-      "product_id": 9301108261105,
-      "variant_ids": [],
-      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4582751119324_1.jpg?v=1758531282",
-      "width": 1200,
-      "height": 1200
-    },
-    "variant_ids": [
-      46940066939121
-    ],
-    "available": false,
-    "published_at": "2026-11-19T18:00:32+09:00",
-    "created_at": "2025-09-18T14:41:16+09:00"
   },
   {
     "id": 7822736556273,
@@ -113367,7 +113344,7 @@
     "variant_ids": [
       47083494768881
     ],
-    "available": true,
+    "available": false,
     "published_at": "2025-11-07T11:00:19+09:00",
     "created_at": "2025-11-04T15:30:01+09:00"
   },

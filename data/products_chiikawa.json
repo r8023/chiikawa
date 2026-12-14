@@ -8947,7 +8947,7 @@
     "variant_ids": [
       47810631368945
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-02-20T11:00:15+09:00",
     "created_at": "2026-02-16T17:34:02+09:00"
   },
@@ -9039,7 +9039,7 @@
     "variant_ids": [
       47810631532785
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-02-20T11:00:16+09:00",
     "created_at": "2026-02-16T17:34:16+09:00"
   },
@@ -11938,7 +11938,7 @@
     "variant_ids": [
       46867472842993
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-01-23T11:01:48+09:00",
     "created_at": "2025-09-01T21:02:01+09:00"
   },
@@ -29975,7 +29975,7 @@
     "variant_ids": [
       45728872792305
     ],
-    "available": true,
+    "available": false,
     "published_at": "2024-11-29T11:00:03+09:00",
     "created_at": "2024-11-25T12:12:17+09:00"
   },
@@ -48015,7 +48015,7 @@
     "variant_ids": [
       47956776517873
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-05-08T11:02:45+09:00",
     "created_at": "2026-03-26T15:16:15+09:00"
   },
@@ -52873,7 +52873,7 @@
     "variant_ids": [
       47956768948465
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-05-08T11:01:39+09:00",
     "created_at": "2026-03-26T15:12:29+09:00"
   },
@@ -66361,7 +66361,7 @@
     "variant_ids": [
       43701908898033
     ],
-    "available": true,
+    "available": false,
     "published_at": "2025-07-18T11:01:08+09:00",
     "created_at": "2023-03-22T15:44:17+09:00"
   },
@@ -76937,7 +76937,7 @@
     "variant_ids": [
       47737773523185
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-01-30T11:00:27+09:00",
     "created_at": "2026-01-27T18:02:03+09:00"
   },
@@ -94073,7 +94073,7 @@
     "variant_ids": [
       48342776873201
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-12-10T18:00:34+09:00",
     "created_at": "2026-06-23T11:58:58+09:00"
   },
@@ -97010,7 +97010,7 @@
     "variant_ids": [
       46071722377457
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-04-15T18:00:25+09:00",
     "created_at": "2025-04-15T15:35:19+09:00"
   },

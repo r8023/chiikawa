@@ -19566,12 +19566,22 @@
   },
   "15355544469745": {
     "id": 15355544469745,
-    "available": false,
-    "restock_date": "2026/12/18"
+    "available": true,
+    "restock_date": null
   },
   "15355543978225": {
     "id": 15355543978225,
-    "available": false,
-    "restock_date": "2026/12/18"
+    "available": true,
+    "restock_date": null
+  },
+  "9821306388721": {
+    "id": 9821306388721,
+    "available": true,
+    "restock_date": null
+  },
+  "9821306519793": {
+    "id": 9821306519793,
+    "available": true,
+    "restock_date": null
   }
 }

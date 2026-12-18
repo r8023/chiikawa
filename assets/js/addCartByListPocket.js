@@ -124,6 +124,26 @@
       margin-top: 4px;
     }
 
+    #auto-cart-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 26px;
+        height: 26px;
+        border: none;
+        border-radius: 50%;
+        background: transparent;
+        color: #fff;
+        font-size: 21px;
+        line-height: 1;
+        cursor: pointer;
+        pointer-events: auto;
+    }
+
+    #auto-cart-close:hover {
+        background: rgba(255,255,255,.15);
+    }
+
     @keyframes auto-cart-in {
       from { opacity: 0; transform: translateX(25px); }
       to { opacity: 1; transform: translateX(0); }
@@ -135,7 +155,8 @@
   const ui = document.createElement("div");
   ui.id = "auto-cart-ui";
   ui.innerHTML = `
-    <div id="auto-cart-status">
+    <div id="auto-cart-status" style="position:relative">
+      <button id="auto-cart-close" title="關閉通知">×</button>
       <div style="font-size:15px;font-weight:bold">
         🛒 自動加入購物車
       </div>
@@ -151,6 +172,11 @@
   `;
 
   document.body.appendChild(ui);
+
+  document.getElementById("auto-cart-close")
+  .addEventListener("click", () => {
+    ui.remove();
+  });
 
   const toastContainer =
     document.getElementById("auto-cart-toasts");

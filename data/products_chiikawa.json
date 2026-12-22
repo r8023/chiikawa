@@ -28863,6 +28863,29 @@
     "created_at": "2025-11-18T14:18:43+09:00"
   },
   {
+    "id": 15409991090417,
+    "title": "ちいかわ 「おモチ」なオデマスコット",
+    "price": "1210",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609420460",
+    "image": {
+      "id": 52047308980465,
+      "created_at": "2026-12-17T17:41:49+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:41:49+09:00",
+      "product_id": 15409991090417,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609420460_1_07e3987f-af2d-45ee-997c-3e4dd48ef656.jpg?v=1797496909",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051569901809
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:06+09:00",
+    "created_at": "2026-12-17T13:24:48+09:00"
+  },
+  {
     "id": 7700133511409,
     "title": "ちいかわ 「オデ」のぬいぐるみ",
     "price": "5500",
@@ -55520,6 +55543,29 @@
     "created_at": "2026-06-23T11:56:58+09:00"
   },
   {
+    "id": 15409991614705,
+    "title": "ちいかわ ちいかわベーカリー ボンボンドロップシール",
+    "price": "550",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609403166",
+    "image": {
+      "id": 52047191146737,
+      "created_at": "2026-12-17T17:38:11+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:38:12+09:00",
+      "product_id": 15409991614705,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609403166_1_3feffd69-f63c-4c16-84c5-2d7cd84148cf.jpg?v=1797496692",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051571671281
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:04+09:00",
+    "created_at": "2026-12-17T13:25:00+09:00"
+  },
+  {
     "id": 8662933668081,
     "title": "ちいかわ ちいかわベーカリー ランチトートバッグ",
     "price": "3080",
@@ -72408,6 +72454,98 @@
     "available": false,
     "published_at": "2022-06-17T11:02:13+09:00",
     "created_at": "2022-06-12T20:30:26+09:00"
+  },
+  {
+    "id": 15409991385329,
+    "title": "ちいかわ ふわふわヘアバンド（うさぎ）",
+    "price": "1760",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609410232",
+    "image": {
+      "id": 52047268708593,
+      "created_at": "2026-12-17T17:40:35+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:40:36+09:00",
+      "product_id": 15409991385329,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609410232_1_ac138305-1e36-4e00-92a5-50a23481c945.jpg?v=1797496836",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051571409137
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:04+09:00",
+    "created_at": "2026-12-17T13:24:54+09:00"
+  },
+  {
+    "id": 15409991221489,
+    "title": "ちいかわ ふわふわヘアバンド（ちいかわ）",
+    "price": "1760",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609410218",
+    "image": {
+      "id": 52047287976177,
+      "created_at": "2026-12-17T17:41:17+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:41:18+09:00",
+      "product_id": 15409991221489,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609410218_1_46ed7dd5-d6c6-4308-adcb-588eb8af9357.jpg?v=1797496878",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051570950385
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:06+09:00",
+    "created_at": "2026-12-17T13:24:51+09:00"
+  },
+  {
+    "id": 15409991319793,
+    "title": "ちいかわ ふわふわヘアバンド（ハチワレ）",
+    "price": "1760",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609410225",
+    "image": {
+      "id": 52047276474609,
+      "created_at": "2026-12-17T17:40:57+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:40:57+09:00",
+      "product_id": 15409991319793,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609410225_1_cacb6ce1-4708-4ef3-820d-cacd5a48450c.jpg?v=1797496857",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051571343601
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:05+09:00",
+    "created_at": "2026-12-17T13:24:53+09:00"
+  },
+  {
+    "id": 15409991450865,
+    "title": "ちいかわ ふわふわヘアバンド（モモンガ）",
+    "price": "1760",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609410249",
+    "image": {
+      "id": 52047258353905,
+      "created_at": "2026-12-17T17:40:09+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:40:10+09:00",
+      "product_id": 15409991450865,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609410249_1_120f0a9a-b645-483b-8c21-16254a0abe28.jpg?v=1797496810",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051571474673
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:03+09:00",
+    "created_at": "2026-12-17T13:24:56+09:00"
   },
   {
     "id": 8416186171633,
@@ -97549,7 +97687,7 @@
     "variant_ids": [
       46071722344689
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-04-15T18:00:27+09:00",
     "created_at": "2025-04-15T15:35:18+09:00"
   },
@@ -151194,6 +151332,30 @@
     "created_at": "2024-11-29T22:36:51+09:00"
   },
   {
+    "id": 15409991549169,
+    "title": "ちいかわ トレーディングおかおポーチ（ともだちたくさん！編）（全8種）",
+    "price": "990",
+    "url": "https://chiikawamarket.jp/collections/all/products/4571609403708",
+    "image": {
+      "id": 52047205335281,
+      "created_at": "2026-12-17T17:38:40+09:00",
+      "position": 1,
+      "updated_at": "2026-12-17T17:38:41+09:00",
+      "product_id": 15409991549169,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0626/7142/1681/files/4571609403708_0.jpg?v=1797496721",
+      "width": 1200,
+      "height": 1200
+    },
+    "variant_ids": [
+      68051571572977,
+      68051571605745
+    ],
+    "available": false,
+    "published_at": "2026-12-22T15:00:04+09:00",
+    "created_at": "2026-12-17T13:24:59+09:00"
+  },
+  {
     "id": 7708166160625,
     "title": "ちいかわ トレーディングぶるぶるず（全5種） 1BOX 5個入",
     "price": "5500",
@@ -158144,7 +158306,7 @@
       67989897740529,
       67989897773297
     ],
-    "available": true,
+    "available": false,
     "published_at": "2026-12-18T11:00:25+09:00",
     "created_at": "2026-12-14T10:27:08+09:00"
   },
